@@ -33,6 +33,7 @@ dialog{border:0;padding:0;width:96vw;height:94vh;max-width:none;max-height:none;
 <div class="row"><label for="lwk">Độ đậm nét</label><select id="lwk"><option value=".5">Mảnh</option><option value="1" selected>Đúng bản vẽ</option><option value="1.5">Đậm</option></select></div>
 <h2>File PDF</h2><div class="seg"><label><input type="radio" name="out" value="one" checked><span>Gộp một file</span></label><label><input type="radio" name="out" value="many"><span>Mỗi tờ một file</span></label></div>
 <label class="ck"><input type="checkbox" id="auto">Tự chuyển và tải PDF ngay khi thả bản vẽ</label>
+<p class="mut" style="margin:18px 0 0">Phần mềm nguồn mở, giấy phép GPL-3.0. <a href="https://github.com/duongnx-lab/dwgtopdf" target="_blank" rel="noopener">Xem mã nguồn</a></p>
 </div><div id="go"><button class="btn pri" id="bGo" disabled>Chuyển sang PDF</button><div class="bar" id="bar" hidden><i></i></div><p id="msg" role="status">Chưa có bản vẽ</p></div></aside>
 <main id="main"><div id="drop"><h1>Thả file DWG vào đây</h1><p>Chọn một hoặc nhiều bản vẽ. Nếu bản vẽ có khung tên tham chiếu (Xref) hoặc ảnh chèn, thả kèm các file đó để in đủ.</p><button class="btn pri" id="bPick">Chọn bản vẽ</button></div><div id="list" hidden></div></main></div>
 <input type="file" id="fDwg" multiple hidden accept=".dwg,.dxf,.shx,.ttf,.ctb,.png,.jpg,.jpeg,.bmp"><input type="file" id="fFont" multiple hidden accept=".shx,.ttf,.ttc"><input type="file" id="fCtb" hidden accept=".ctb">
